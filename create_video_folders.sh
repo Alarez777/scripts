@@ -1,8 +1,6 @@
 #!/bin/bash
-"""
-Se penso para que cree un directorio para cada video
-y meta dentro ese mismo mkv
-"""
+# Se penso para que cree un directorio para cada video
+# y meta dentro ese mismo mkv
 shopt -s nullglob
 
 for movie in *.mkv *.mp4 *.m4v *.avi; do
