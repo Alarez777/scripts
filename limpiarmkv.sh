@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-"""
-Fure creado para quitar el spam puesto en los nombres de las pistas en mkv.
-como paginas web o usuarios.
-"""
+# Fue creado para quitar el spam puesto en los nombres de las pistas en mkv.
+# como paginas web o usuarios.
 # limpiarmkv.sh
 # Uso:
 #   ./limpiarmkv.sh "[texto_a_quitar]"                -> procesa todos los .mkv del dir
