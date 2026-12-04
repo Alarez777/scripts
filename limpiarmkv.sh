@@ -80,12 +80,6 @@ for archivo in "${files[@]}"; do
       continue
     fi
 
-    if [[ -z "$nuevo" ]]; then
-      # seguridad: si al quitar quedó vacío, NO aplicamos el cambio automáticamente
-      echo "  Aviso: Pista ID $id: \"$nombre\" → \"\" (se omite para evitar dejar nombre vacío)."
-      continue
-    fi
-
     echo "  Pista ID $id: \"$nombre\" → \"$nuevo\""
     # IMPORTANT: usamos track:@$((i+1)) para evitar desfase (mkvmerge .tracks es 0-based, @N es 1-based)
     mkvpropedit "$archivo" --edit track:@$((i+1)) --set "name=$nuevo" >/dev/null
